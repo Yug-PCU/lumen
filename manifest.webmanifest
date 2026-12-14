@@ -1,0 +1,12 @@
+{
+  "name": "Lumen — Learn by Doing",
+  "short_name": "Lumen",
+  "description": "Interactive STEM lessons in math, computer science, AI, data and science.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#5b4cf0",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
